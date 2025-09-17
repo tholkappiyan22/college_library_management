@@ -1,0 +1,75 @@
+# ======================
+# Environment
+# ======================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# ======================
+# Dependency directories
+# ======================
+node_modules/
+jspm_packages/
+
+# ======================
+# Database files
+# ======================
+*.db
+*.sqlite
+*.sqlite3
+database.db
+library.db
+/database/
+!/database/README.md  # Keep only README in database folder
+
+# ======================
+# Logs
+# ======================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# ======================
+# Operating System Files
+# ======================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ======================
+# IDE/Editor
+# ======================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ======================
+# Build artifacts
+# ======================
+dist/
+build/
+coverage/
+*.exe
+*.out
+
+# ======================
+# Testing
+# ======================
+/test-results.xml
+
+# ======================
+# Sequelize CLI
+# ======================
+/config/config.json

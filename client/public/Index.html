@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Library Management System</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 College Library Management System</h1>
+            <div class="nav-tabs">
+                <button class="nav-btn active" onclick="showPage('home')">Home</button>
+                <button class="nav-btn" onclick="showPage('login')">Login</button>
+                <button class="nav-btn" onclick="showPage('catalog')">Catalog</button>
+                <button class="nav-btn" onclick="showPage('dashboard')">Dashboard</button>
+                <button class="nav-btn" onclick="showPage('librarian')">Librarian</button>
+                <button class="nav-btn" onclick="showPage('admin')">Admin</button>
+            </div>
+        </div>
+
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="welcome-section">
+                <h2>Welcome to Our Digital Library</h2>
+                <p>Discover, borrow, and manage your academic resources with ease</p>
+                <button class="btn" onclick="showPage('catalog')">Browse Catalog</button>
+                <button class="btn" onclick="showPage('login')">Login</button>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Advanced Search</h3>
+                    <p>Find books quickly with powerful search filters and recommendations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Digital Access</h3>
+                    <p>Access e-books, journals, and research papers from anywhere</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>Smart Notifications</h3>
+                    <p>Get timely reminders for due dates and new arrivals</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Personal Dashboard</h3>
+                    <p>Track your reading history, fines, and reservations</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="login" class="page">
+            <div class="login-form">
+                <h2>Login to Your Account</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Email/Student ID</label>
+                        <input type="text" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Login As</label>
+                        <select id="userRole">
+                            <option value="student">Student</option>
+                            <option value="faculty">Faculty</option>
+                            <option value="librarian">Librarian</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Login</button>
+                </form>
+                <p>
+                    <a href="#" onclick="showRegistrationForm()">Don't have an account? Register here</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- Other pages (Catalog, Dashboard, Librarian, Admin) remain the same -->
+        <!-- ... -->
+
+    </div>
+    <script src="/js/main.js"></script>
+</body>
+</html>
